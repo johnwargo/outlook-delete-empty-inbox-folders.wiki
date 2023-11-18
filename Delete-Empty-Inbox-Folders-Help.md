@@ -1,5 +1,3 @@
-[[https://github.com/johnwargo/outlook-delete-empty-inbox-folders/blob/main/icon/folder-128.png|Application Icon]]
-
 A simple Microsoft Windows application that deletes all empty Inbox folders in the default Outlook profile on the system running the app. 
 
 [Application Icon File](https://www.flaticon.com/free-icon/folder_4080842?term=folder+delete&page=1&position=31&origin=search&related_id=4080842); Icon Attribution: <a href="https://www.flaticon.com/free-icons/delete" title="delete icons">Delete icons created by Freepik - Flaticon</a>
