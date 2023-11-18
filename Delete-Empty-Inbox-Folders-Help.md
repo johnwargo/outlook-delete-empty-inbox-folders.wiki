@@ -75,13 +75,8 @@ The application only works with the default Outlook profile on the system. It's 
 
 The application was only tested against a local PST file (not an Offline Outlook Data file (`.ost`) from Microsoft Exchange). It may work with an Offline Outlook Data file, I truly have no idea.
 
-
-## Requirements
-
-The application uses several [Konopka Signature VCL Controls](https://www.componentsource.com/product/konopka-signature-vcl-controls) formerly known as Raize Components. They ship free with Delphi now, so you will just have to install the package using the GetIt Package Manager to build this app on your own.
-
 ***
 
-If this code helps you, please consider buying me a coffee.
+If this application helps you, please consider buying me a coffee.
 
 <a href="https://www.buymeacoffee.com/johnwargo" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
