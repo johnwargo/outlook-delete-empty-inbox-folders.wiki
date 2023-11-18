@@ -26,11 +26,11 @@ No folder deletion happens yet, you must first review the list and validate that
 
 For troubleshooting purposes, the application creates a log file every time the application executes. The file is called `DeleteEmptyFolders.log` and the application creates the file in the default Windows `temp` folder. To locate the system's `temp` folder, open Windows Explorer and enter `%temp%` in the location field at the top of the Explorer window as shown below.
 
-![Windows Explorer](/images/figure-03.png)
+[[https://github.com/johnwargo/outlook-delete-empty-inbox-folders/blob/main/images/figure-03.png|Windows Explorer]]
 
 When you press the keyboard's **Enter** key, Explorer will open the system's `temp` folder as shown in the following figure.
 
-![Windows Explorer Temp Folder](/images/figure-04.png)
+[[https://github.com/johnwargo/outlook-delete-empty-inbox-folders/blob/main/images/figure-04.png|Windows Explorer Temp Folder]
 
 The contents of the file look something like the following text.
 
