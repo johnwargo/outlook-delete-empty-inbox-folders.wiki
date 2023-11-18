@@ -12,11 +12,11 @@ This application is a simple utility for Microsoft Windows that automatically de
 
 When you start the application, a splash screen appears for two seconds as shown below.
 
-![Application Splash Screen](/images/figure-01.png)
+[[https://github.com/johnwargo/outlook-delete-empty-inbox-folders/blob/main/images/figure-01.png|Application Splash Screen]]
 
 When the main screen appears, click the **Analyze** button to scan the default profile's Inbox for empty folders. 
 
-![Application Main Screen](/images/figure-02.png)
+[[https://github.com/johnwargo/outlook-delete-empty-inbox-folders/blob/main/images/figure-02.png|Application Main Screen]]
 
 When the application finds an empty Inbox folder, even in a sub-folder, it adds the folder path to the sorted list of folders on the application's main screen. The application displays the number of empty folders in the status bar at the bottom of the application window.
 
