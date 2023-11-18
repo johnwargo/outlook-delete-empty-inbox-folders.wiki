@@ -30,7 +30,7 @@ For troubleshooting purposes, the application creates a log file every time the 
 
 When you press the keyboard's **Enter** key, Explorer will open the system's `temp` folder as shown in the following figure.
 
-[[https://github.com/johnwargo/outlook-delete-empty-inbox-folders/blob/main/images/figure-04.png|Windows Explorer Temp Folder]
+[[https://github.com/johnwargo/outlook-delete-empty-inbox-folders/blob/main/images/figure-04.png|Windows Explorer Temp Folder]]
 
 The contents of the file look something like the following text.
 
